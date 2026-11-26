@@ -1,0 +1,13 @@
+[package]
+name = "lord_of_the_rust"
+version = "0.1.0"
+edition = "2024"
+description = "A 62-chapter Lord of the Rings terminal parody"
+license = "MIT"
+readme = "README.md"
+keywords = ["parody", "tui", "ascii-art"]
+categories = ["command-line-utilities"]
+publish = false
+
+[dependencies]
+crossterm = "0.29.0"
